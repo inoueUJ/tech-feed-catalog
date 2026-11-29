@@ -9,9 +9,9 @@
   volume: ~7/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-10-30'
+  latest_post: '2026-11-26'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: DeNA Engineering
   url: https://engineering.dena.com/index.xml
   site: https://engineering.dena.com/
@@ -20,12 +20,12 @@
   language: ja
   tags:
   - japan-tech
-  volume: ~8/month
+  volume: ~9/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-16'
+  latest_post: '2026-11-26'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: Discord Engineering
   url: https://discord.com/blog/rss.xml
   site: https://discord.com/category/engineering
@@ -34,12 +34,12 @@
   language: en
   tags:
   - global-tech
-  volume: ~6/month
+  volume: ~7/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-19'
+  latest_post: '2026-11-24'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: Dropbox Tech
   url: https://dropbox.tech/feed
   site: https://dropbox.tech/
@@ -53,7 +53,7 @@
   has_timestamps: true
   latest_post: '2026-11-05'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: Figma Engineering
   url: https://www.figma.com/blog/feed/atom.xml
   site: https://www.figma.com/blog/engineering/
@@ -65,9 +65,9 @@
   volume: ~15/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-20'
+  latest_post: '2026-11-23'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: freee Developers Hub
   url: https://developers.freee.co.jp/feed
   site: https://developers.freee.co.jp/
@@ -79,9 +79,9 @@
   volume: ~4/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-16'
+  latest_post: '2026-11-25'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: LINE / LY Engineering
   url: https://techblog.lycorp.co.jp/ja/feed/index.xml
   site: https://techblog.lycorp.co.jp/ja
@@ -93,9 +93,9 @@
   volume: ~15/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-19'
+  latest_post: '2026-11-25'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: Netflix Tech Blog
   url: https://netflixtechblog.com/feed
   site: https://netflixtechblog.com/
@@ -104,12 +104,12 @@
   language: en
   tags:
   - global-tech
-  volume: ~8/month
+  volume: ~7/month
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-11-17'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: Shopify Engineering
   url: https://shopify.engineering/blog.atom
   site: https://shopify.engineering/
@@ -123,7 +123,7 @@
   has_timestamps: true
   latest_post: '2026-11-18'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: Slack Engineering
   url: https://slack.engineering/feed/
   site: https://slack.engineering/
@@ -137,7 +137,7 @@
   has_timestamps: true
   latest_post: '2026-07-14'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: SmartHR Tech Blog
   url: https://tech.smarthr.jp/feed
   site: https://tech.smarthr.jp/
@@ -149,9 +149,9 @@
   volume: ~25/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-20'
+  latest_post: '2026-11-27'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: Stripe Engineering
   url: https://stripe.com/blog/feed.rss
   site: https://stripe.com/blog/engineering
@@ -163,9 +163,9 @@
   volume: ~6/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-19'
+  latest_post: '2026-11-23'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: ZOZO TECH BLOG
   url: https://techblog.zozo.com/feed
   site: https://techblog.zozo.com/
@@ -177,9 +177,9 @@
   volume: ~10/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-20'
+  latest_post: '2026-11-24'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: クックパッド開発者ブログ
   url: https://techlife.cookpad.com/feed
   site: https://techlife.cookpad.com/
@@ -193,7 +193,7 @@
   has_timestamps: true
   latest_post: '2026-09-02'
   status: ok
-  last_checked: '2026-11-22'
+  last_checked: '2026-11-29'
 - name: メルカリ engineering
   url: https://engineering.mercari.com/blog/feed.xml
   site: https://engineering.mercari.com/blog/
@@ -206,6 +206,6 @@
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-11-10'
-  status: blocked
-  last_checked: '2026-11-22'
-  status_detail: refuses automated clients (HTTP 403 from CI)
+  status: broken
+  last_checked: '2026-11-29'
+  status_detail: HTTP 503

@@ -40,117 +40,117 @@ notebooklm-radio の設定ファイルは、このカタログを元にしたビ
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [Anthropic Engineering](https://www.anthropic.com/research) | ブログ | ~120/month | ★★ | en | [sitemap](https://www.anthropic.com/sitemap.xml) | ✅ 2026-11-22 |
-| [Anthropic News](https://www.anthropic.com/news) | ブログ | ~150/month | ★★ | en | [sitemap](https://www.anthropic.com/sitemap.xml) | ✅ 2026-11-22 |
-| [Google AI Blog](https://blog.google/technology/ai/) | ブログ | ~10/month | ★★★ | en | [RSS](https://blog.google/technology/ai/rss/) | ✅ 2026-11-22 |
-| [Google DeepMind](https://deepmind.google/discover/blog/) | ブログ | ~10/month | ★★★ | en | [RSS](https://deepmind.google/blog/rss.xml) | ✅ 2026-11-22 |
-| [Google Gemini](https://blog.google/products/gemini/) | ブログ | ~40/month | ★★★ | en | [RSS](https://blog.google/products/gemini/rss/) | ✅ 2026-11-22 |
-| [Hugging Face](https://huggingface.co/blog) | ブログ | ~25/month | ★★★ | en | [RSS](https://huggingface.co/blog/feed.xml) | ✅ 2026-11-22 |
-| [OpenAI News](https://openai.com/news) | ブログ | ~80/month | ★★ | en | [RSS](https://openai.com/news/rss.xml) ¹ | ✅ 2026-11-22 |
-| [Simon Willison](https://simonwillison.net/) | ブログ | ~90/month | ★★ | en | [RSS](https://simonwillison.net/atom/everything/) | ✅ 2026-11-22 |
+| [Anthropic Engineering](https://www.anthropic.com/research) | ブログ | ~105/month | ★★ | en | [sitemap](https://www.anthropic.com/sitemap.xml) | ✅ 2026-11-29 |
+| [Anthropic News](https://www.anthropic.com/news) | ブログ | ~135/month | ★★ | en | [sitemap](https://www.anthropic.com/sitemap.xml) | ✅ 2026-11-29 |
+| [Google AI Blog](https://blog.google/technology/ai/) | ブログ | ~10/month | ★★★ | en | [RSS](https://blog.google/technology/ai/rss/) | ✅ 2026-11-29 |
+| [Google DeepMind](https://deepmind.google/discover/blog/) | ブログ | ~10/month | ★★★ | en | [RSS](https://deepmind.google/blog/rss.xml) | ✅ 2026-11-29 |
+| [Google Gemini](https://blog.google/products/gemini/) | ブログ | ~35/month | ★★★ | en | [RSS](https://blog.google/products/gemini/rss/) | ✅ 2026-11-29 |
+| [Hugging Face](https://huggingface.co/blog) | ブログ | ~25/month | ★★★ | en | [RSS](https://huggingface.co/blog/feed.xml) | ✅ 2026-11-29 |
+| [OpenAI News](https://openai.com/news) | ブログ | ~80/month | ★★ | en | [RSS](https://openai.com/news/rss.xml) ¹ | ✅ 2026-11-29 |
+| [Simon Willison](https://simonwillison.net/) | ブログ | ~80/month | ★★★ | en | [RSS](https://simonwillison.net/atom/everything/) | ✅ 2026-11-29 |
 
 ### AI コーディングツール
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [Antigravity](https://antigravity.google/blog) | ブログ | unknown | ★★★ | en | [sitemap](https://antigravity.google/sitemap.xml) | ✅ 2026-11-22 |
-| [Claude Blog](https://claude.com/resources/articles) | ブログ | unknown | ★★★ | en | [sitemap](https://claude.com/sitemap.xml) | ✅ 2026-11-22 |
-| [Claude Code](https://code.claude.com/docs/en/whats-new) | リリース | ~2/month | ★★ | en | [RSS](https://code.claude.com/docs/en/whats-new/rss.xml) | ✅ 2026-11-22 |
-| [Codex Changelog](https://developers.openai.com/codex/changelog) | 変更履歴 | ~30/month | ★★ | en | [RSS](https://developers.openai.com/codex/changelog/rss.xml) | ✅ 2026-11-22 |
-| [Cursor Changelog](https://cursor.com/changelog) | 変更履歴 | ~3/month | ★★ | en | [RSS](https://cursor.com/changelog/rss.xml) | ✅ 2026-11-22 |
-| [GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/) | ブログ | ~5/month | ★★★ | en | [RSS](https://github.blog/ai-and-ml/github-copilot/feed/) | ✅ 2026-11-22 |
-| [Zed](https://zed.dev/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://zed.dev/blog.rss) | ✅ 2026-11-22 |
+| [Antigravity](https://antigravity.google/blog) | ブログ | unknown | ★★★ | en | [sitemap](https://antigravity.google/sitemap.xml) | ✅ 2026-11-29 |
+| [Claude Blog](https://claude.com/resources/articles) | ブログ | unknown | ★★★ | en | [sitemap](https://claude.com/sitemap.xml) | ✅ 2026-11-29 |
+| [Claude Code](https://code.claude.com/docs/en/whats-new) | リリース | ~2/month | ★★ | en | [RSS](https://code.claude.com/docs/en/whats-new/rss.xml) | ✅ 2026-11-29 |
+| [Codex Changelog](https://developers.openai.com/codex/changelog) | 変更履歴 | ~25/month | ★★ | en | [RSS](https://developers.openai.com/codex/changelog/rss.xml) | ✅ 2026-11-29 |
+| [Cursor Changelog](https://cursor.com/changelog) | 変更履歴 | ~3/month | ★★ | en | [RSS](https://cursor.com/changelog/rss.xml) | ✅ 2026-11-29 |
+| [GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/) | ブログ | ~5/month | ★★★ | en | [RSS](https://github.blog/ai-and-ml/github-copilot/feed/) | ✅ 2026-11-29 |
+| [Zed](https://zed.dev/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://zed.dev/blog.rss) | ✅ 2026-11-29 |
 
 ### クラウド・インフラ
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [AWS Architecture Blog](https://aws.amazon.com/blogs/architecture/) | ブログ | ~30/month | ★★★ | en | [RSS](https://aws.amazon.com/blogs/architecture/feed/) | ✅ 2026-11-22 |
-| [AWS News](https://aws.amazon.com/new/) | 変更履歴 | ~1500/month | ★ | en | [RSS](https://aws.amazon.com/about-aws/whats-new/recent/feed/) | ✅ 2026-11-22 |
-| [Cloudflare Blog](https://blog.cloudflare.com/) | ブログ | ~25/month | ★★★ | en | [RSS](https://blog.cloudflare.com/rss/) | ✅ 2026-11-22 |
-| [Cloudflare Changelog](https://developers.cloudflare.com/changelog/) | 変更履歴 | ~125/month | ★ | en | [RSS](https://developers.cloudflare.com/changelog/rss.xml) | ✅ 2026-11-22 |
-| [Docker](https://www.docker.com/blog/) | ブログ | ~15/month | ★★★ | en | [RSS](https://www.docker.com/blog/feed/) | ✅ 2026-11-22 |
-| [DuckDB](https://duckdb.org/news/) | ブログ | ~8/month | ★★★ | en | [RSS](https://duckdb.org/feed.xml) | ✅ 2026-11-22 |
-| [Fly.io](https://fly.io/blog/) | ブログ | ~2/month | ★★★ | en | [RSS](https://fly.io/blog/feed.xml) | ✅ 2026-11-22 |
-| [GitHub Changelog](https://github.blog/changelog/) | 変更履歴 | ~100/month | ★ | en | [RSS](https://github.blog/changelog/feed/) | ✅ 2026-11-22 |
-| [Google Cloud Blog](https://cloud.google.com/blog) | ブログ | ~200/month | ★★★ | en | [RSS](https://cloudblog.withgoogle.com/rss/) | ✅ 2026-11-22 |
-| [Grafana](https://grafana.com/blog/) | ブログ | ~20/month | ★★★ | en | [RSS](https://grafana.com/blog/index.xml) | ✅ 2026-11-22 |
-| [HashiCorp](https://www.hashicorp.com/blog) | ブログ | ~15/month | ★★★ | en | [RSS](https://www.hashicorp.com/blog/feed.xml) | ✅ 2026-11-22 |
-| [Kubernetes](https://kubernetes.io/blog/) | ブログ | ~8/month | ★★★ | en | [RSS](https://kubernetes.io/feed.xml) | ✅ 2026-11-22 |
-| [PlanetScale](https://planetscale.com/blog) | ブログ | ~10/month | ★★★ | en | [RSS](https://planetscale.com/blog/rss.xml) | ✅ 2026-11-22 |
-| [Sentry](https://blog.sentry.io/) | ブログ | ~10/month | ★★★ | en | [RSS](https://blog.sentry.io/feed.xml) | ✅ 2026-11-22 |
-| [Supabase](https://supabase.com/blog) | ブログ | ~10/month | ★★★ | en | [RSS](https://supabase.com/rss.xml) | ✅ 2026-11-22 |
-| [Vercel Blog](https://vercel.com/blog) | ブログ | ~125/month | ★★★ | en | [RSS](https://vercel.com/blog/feed) | ✅ 2026-11-22 |
-| [Vercel Changelog](https://vercel.com/changelog) | 変更履歴 | ~125/month | ★ | en | [RSS](https://vercel.com/atom) | ✅ 2026-11-22 |
+| [AWS Architecture Blog](https://aws.amazon.com/blogs/architecture/) | ブログ | ~25/month | ★★★ | en | [RSS](https://aws.amazon.com/blogs/architecture/feed/) | ✅ 2026-11-29 |
+| [AWS News](https://aws.amazon.com/new/) | 変更履歴 | ~375/month | ★ | en | [RSS](https://aws.amazon.com/about-aws/whats-new/recent/feed/) | ✅ 2026-11-29 |
+| [Cloudflare Blog](https://blog.cloudflare.com/) | ブログ | ~20/month | ★★★ | en | [RSS](https://blog.cloudflare.com/rss/) | ✅ 2026-11-29 |
+| [Cloudflare Changelog](https://developers.cloudflare.com/changelog/) | 変更履歴 | ~125/month | ★ | en | [RSS](https://developers.cloudflare.com/changelog/rss.xml) | ✅ 2026-11-29 |
+| [Docker](https://www.docker.com/blog/) | ブログ | ~10/month | ★★★ | en | [RSS](https://www.docker.com/blog/feed/) | ✅ 2026-11-29 |
+| [DuckDB](https://duckdb.org/news/) | ブログ | ~9/month | ★★★ | en | [RSS](https://duckdb.org/feed.xml) | ✅ 2026-11-29 |
+| [Fly.io](https://fly.io/blog/) | ブログ | ~2/month | ★★★ | en | [RSS](https://fly.io/blog/feed.xml) | ✅ 2026-11-29 |
+| [GitHub Changelog](https://github.blog/changelog/) | 変更履歴 | ~35/month | ★★ | en | [RSS](https://github.blog/changelog/feed/) | ✅ 2026-11-29 |
+| [Google Cloud Blog](https://cloud.google.com/blog) | ブログ | ~65/month | ★★★ | en | [RSS](https://cloudblog.withgoogle.com/rss/) | ✅ 2026-11-29 |
+| [Grafana](https://grafana.com/blog/) | ブログ | ~15/month | ★★★ | en | [RSS](https://grafana.com/blog/index.xml) | ✅ 2026-11-29 |
+| [HashiCorp](https://www.hashicorp.com/blog) | ブログ | ~15/month | ★★★ | en | [RSS](https://www.hashicorp.com/blog/feed.xml) | ✅ 2026-11-29 |
+| [Kubernetes](https://kubernetes.io/blog/) | ブログ | ~7/month | ★★★ | en | [RSS](https://kubernetes.io/feed.xml) | ✅ 2026-11-29 |
+| [PlanetScale](https://planetscale.com/blog) | ブログ | ~10/month | ★★★ | en | [RSS](https://planetscale.com/blog/rss.xml) | ✅ 2026-11-29 |
+| [Sentry](https://blog.sentry.io/) | ブログ | ~10/month | ★★★ | en | [RSS](https://blog.sentry.io/feed.xml) | ✅ 2026-11-29 |
+| [Supabase](https://supabase.com/blog) | ブログ | ~10/month | ★★★ | en | [RSS](https://supabase.com/rss.xml) | ✅ 2026-11-29 |
+| [Vercel Blog](https://vercel.com/blog) | ブログ | ~110/month | ★★★ | en | [RSS](https://vercel.com/blog/feed) | ✅ 2026-11-29 |
+| [Vercel Changelog](https://vercel.com/changelog) | 変更履歴 | ~110/month | ★ | en | [RSS](https://vercel.com/atom) | ✅ 2026-11-29 |
 
 ### 言語・ランタイム
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [Bun](https://bun.sh/blog) | ブログ | ~2/month | ★★★ | en | [RSS](https://bun.sh/rss.xml) | ✅ 2026-11-22 |
-| [Deno](https://deno.com/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://deno.com/feed) | ✅ 2026-11-22 |
-| [Go Blog](https://go.dev/blog/) | ブログ | ~4/month | ★★★ | en | [RSS](https://go.dev/blog/feed.atom) | ✅ 2026-11-22 |
-| [Node.js](https://nodejs.org/en/blog) | リリース | ~9/month | ★★ | en | [RSS](https://nodejs.org/en/feed/blog.xml) | ✅ 2026-11-22 |
-| [PHP](https://www.php.net/) | リリース | ~10/month | ★★ | en | [RSS](https://www.php.net/feed.atom) | ✅ 2026-11-22 |
-| [Python Insider](https://blog.python.org/) | リリース | ~8/month | ★★ | en | [RSS](https://blog.python.org/feeds/posts/default) | ✅ 2026-11-22 |
-| [Ruby](https://www.ruby-lang.org/en/news/) | リリース | ~7/month | ★★★ | en | [RSS](https://www.ruby-lang.org/en/feeds/news.rss) | ✅ 2026-11-22 |
-| [Rust Blog](https://blog.rust-lang.org/) | ブログ | ~5/month | ★★★ | en | [RSS](https://blog.rust-lang.org/feed.xml) | ✅ 2026-11-22 |
-| [Swift](https://www.swift.org/blog/) | ブログ | ~2/month | ★★★ | en | [RSS](https://www.swift.org/atom.xml) | ✅ 2026-11-22 |
-| [TypeScript](https://devblogs.microsoft.com/typescript/) | ブログ | <1/month | ★★★ | en | [RSS](https://devblogs.microsoft.com/typescript/feed/) | ✅ 2026-11-22 |
+| [Bun](https://bun.sh/blog) | ブログ | ~2/month | ★★★ | en | [RSS](https://bun.sh/rss.xml) | ✅ 2026-11-29 |
+| [Deno](https://deno.com/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://deno.com/feed) | ✅ 2026-11-29 |
+| [Go Blog](https://go.dev/blog/) | ブログ | ~3/month | ★★★ | en | [RSS](https://go.dev/blog/feed.atom) | ✅ 2026-11-29 |
+| [Node.js](https://nodejs.org/en/blog) | リリース | ~9/month | ★★ | en | [RSS](https://nodejs.org/en/feed/blog.xml) | ✅ 2026-11-29 |
+| [PHP](https://www.php.net/) | リリース | ~10/month | ★★ | en | [RSS](https://www.php.net/feed.atom) | ✅ 2026-11-29 |
+| [Python Insider](https://blog.python.org/) | リリース | ~8/month | ★★ | en | [RSS](https://blog.python.org/feeds/posts/default) | ✅ 2026-11-29 |
+| [Ruby](https://www.ruby-lang.org/en/news/) | リリース | ~6/month | ★★★ | en | [RSS](https://www.ruby-lang.org/en/feeds/news.rss) | ✅ 2026-11-29 |
+| [Rust Blog](https://blog.rust-lang.org/) | ブログ | ~5/month | ★★★ | en | [RSS](https://blog.rust-lang.org/feed.xml) | ✅ 2026-11-29 |
+| [Swift](https://www.swift.org/blog/) | ブログ | ~2/month | ★★★ | en | [RSS](https://www.swift.org/atom.xml) | ✅ 2026-11-29 |
+| [TypeScript](https://devblogs.microsoft.com/typescript/) | ブログ | <1/month | ★★★ | en | [RSS](https://devblogs.microsoft.com/typescript/feed/) | ✅ 2026-11-29 |
 
 ### フロントエンド
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [Astro](https://astro.build/blog/) | ブログ | ~3/month | ★★★ | en | [RSS](https://astro.build/rss.xml) | ✅ 2026-11-22 |
-| [Chrome for Developers](https://developer.chrome.com/blog) | ブログ | ~4/month | ★★★ | en | [RSS](https://developer.chrome.com/static/blog/feed.xml) | ✅ 2026-11-22 |
-| [Mozilla Hacks](https://hacks.mozilla.org/) | ブログ | <1/month | ★★★ | en | [RSS](https://hacks.mozilla.org/feed/) | ✅ 2026-11-22 |
-| [Next.js](https://nextjs.org/blog) | ブログ | ~5/month | ★★★ | en | [RSS](https://nextjs.org/feed.xml) | ✅ 2026-11-22 |
-| [React](https://react.dev/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://react.dev/rss.xml) | ✅ 2026-11-22 |
-| [Svelte](https://svelte.dev/blog) | ブログ | ~1/month | ★★★ | en | [RSS](https://svelte.dev/blog/rss.xml) | ✅ 2026-11-22 |
-| [Tailwind CSS](https://tailwindcss.com/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://tailwindcss.com/feeds/feed.xml) | ✅ 2026-11-22 |
-| [Vite](https://vite.dev/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://vite.dev/blog.rss) | ✅ 2026-11-22 |
-| [Vue.js](https://blog.vuejs.org/) | ブログ | <1/month | ★★★ | en | [RSS](https://blog.vuejs.org/feed.rss) | 💤 no new posts for 812 days |
-| [WebKit](https://webkit.org/blog/) | ブログ | ~9/month | ★★★ | en | [RSS](https://webkit.org/feed/) | ✅ 2026-11-22 |
+| [Astro](https://astro.build/blog/) | ブログ | ~2/month | ★★★ | en | [RSS](https://astro.build/rss.xml) | ✅ 2026-11-29 |
+| [Chrome for Developers](https://developer.chrome.com/blog) | ブログ | ~4/month | ★★★ | en | [RSS](https://developer.chrome.com/static/blog/feed.xml) | ✅ 2026-11-29 |
+| [Mozilla Hacks](https://hacks.mozilla.org/) | ブログ | <1/month | ★★★ | en | [RSS](https://hacks.mozilla.org/feed/) | ✅ 2026-11-29 |
+| [Next.js](https://nextjs.org/blog) | ブログ | ~5/month | ★★★ | en | [RSS](https://nextjs.org/feed.xml) | ✅ 2026-11-29 |
+| [React](https://react.dev/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://react.dev/rss.xml) | ✅ 2026-11-29 |
+| [Svelte](https://svelte.dev/blog) | ブログ | ~1/month | ★★★ | en | [RSS](https://svelte.dev/blog/rss.xml) | ✅ 2026-11-29 |
+| [Tailwind CSS](https://tailwindcss.com/blog) | ブログ | <1/month | ★★★ | en | [RSS](https://tailwindcss.com/feeds/feed.xml) | ✅ 2026-11-29 |
+| [Vite](https://vite.dev/blog) | ブログ | ~10/month | ★★★ | en | [RSS](https://vite.dev/blog.rss) | ✅ 2026-11-29 |
+| [Vue.js](https://blog.vuejs.org/) | ブログ | <1/month | ★★★ | en | [RSS](https://blog.vuejs.org/feed.rss) | 💤 no new posts for 819 days |
+| [WebKit](https://webkit.org/blog/) | ブログ | ~8/month | ★★★ | en | [RSS](https://webkit.org/feed/) | ✅ 2026-11-29 |
 
 ### セキュリティ
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [Cloudflare Security](https://blog.cloudflare.com/tag/security/) | ブログ | ~20/month | ★★★ | en | [RSS](https://blog.cloudflare.com/tag/security/rss/) | ✅ 2026-11-22 |
-| [GitHub Security](https://github.blog/security/) | ブログ | ~2/month | ★★★ | en | [RSS](https://github.blog/security/feed/) | ✅ 2026-11-22 |
-| [Google Project Zero](https://googleprojectzero.blogspot.com/) | ブログ | ~2/month | ★★★ | en | [RSS](https://googleprojectzero.blogspot.com/feeds/posts/default) | ✅ 2026-11-22 |
-| [Google Security Blog](https://security.googleblog.com/) | ブログ | <1/month | ★★★ | en | [RSS](https://security.googleblog.com/feeds/posts/default) | 💤 no new posts for 212 days |
-| [Rust Security Advisories](https://rustsec.org/advisories/) | 変更履歴 | ~380/month | ★ | en | [RSS](https://rustsec.org/feed.xml) | ✅ 2026-11-22 |
+| [Cloudflare Security](https://blog.cloudflare.com/tag/security/) | ブログ | ~15/month | ★★★ | en | [RSS](https://blog.cloudflare.com/tag/security/rss/) | ✅ 2026-11-29 |
+| [GitHub Security](https://github.blog/security/) | ブログ | ~3/month | ★★★ | en | [RSS](https://github.blog/security/feed/) | ✅ 2026-11-29 |
+| [Google Project Zero](https://googleprojectzero.blogspot.com/) | ブログ | ~2/month | ★★★ | en | [RSS](https://googleprojectzero.blogspot.com/feeds/posts/default) | ✅ 2026-11-29 |
+| [Google Security Blog](https://security.googleblog.com/) | ブログ | <1/month | ★★★ | en | [RSS](https://security.googleblog.com/feeds/posts/default) | 💤 no new posts for 219 days |
+| [Rust Security Advisories](https://rustsec.org/advisories/) | 変更履歴 | ~70/month | ★ | en | [RSS](https://rustsec.org/feed.xml) | ✅ 2026-11-29 |
 
 ### 企業テックブログ
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [Cybozu Engineering](https://blog.cybozu.io/) | ブログ | ~7/month | ★★★ | ja | [RSS](https://blog.cybozu.io/feed) | ✅ 2026-11-22 |
-| [DeNA Engineering](https://engineering.dena.com/) | ブログ | ~8/month | ★★★ | ja | [RSS](https://engineering.dena.com/index.xml) | ✅ 2026-11-22 |
-| [Discord Engineering](https://discord.com/category/engineering) | ブログ | ~6/month | ★★★ | en | [RSS](https://discord.com/blog/rss.xml) | ✅ 2026-11-22 |
-| [Dropbox Tech](https://dropbox.tech/) | ブログ | ~2/month | ★★★ | en | [RSS](https://dropbox.tech/feed) | ✅ 2026-11-22 |
-| [Figma Engineering](https://www.figma.com/blog/engineering/) | ブログ | ~15/month | ★★★ | en | [RSS](https://www.figma.com/blog/feed/atom.xml) | ✅ 2026-11-22 |
-| [freee Developers Hub](https://developers.freee.co.jp/) | ブログ | ~4/month | ★★★ | ja | [RSS](https://developers.freee.co.jp/feed) | ✅ 2026-11-22 |
-| [LINE / LY Engineering](https://techblog.lycorp.co.jp/ja) | ブログ | ~15/month | ★★★ | ja | [RSS](https://techblog.lycorp.co.jp/ja/feed/index.xml) | ✅ 2026-11-22 |
-| [Netflix Tech Blog](https://netflixtechblog.com/) | ブログ | ~8/month | ★★★ | en | [RSS](https://netflixtechblog.com/feed) | ✅ 2026-11-22 |
-| [Shopify Engineering](https://shopify.engineering/) | ブログ | ~5/month | ★★★ | en | [RSS](https://shopify.engineering/blog.atom) | ✅ 2026-11-22 |
-| [Slack Engineering](https://slack.engineering/) | ブログ | <1/month | ★★★ | en | [RSS](https://slack.engineering/feed/) | ✅ 2026-11-22 |
-| [SmartHR Tech Blog](https://tech.smarthr.jp/) | ブログ | ~25/month | ★★★ | ja | [RSS](https://tech.smarthr.jp/feed) | ✅ 2026-11-22 |
-| [Stripe Engineering](https://stripe.com/blog/engineering) | ブログ | ~6/month | ★★★ | en | [RSS](https://stripe.com/blog/feed.rss) | ✅ 2026-11-22 |
-| [ZOZO TECH BLOG](https://techblog.zozo.com/) | ブログ | ~10/month | ★★★ | ja | [RSS](https://techblog.zozo.com/feed) | ✅ 2026-11-22 |
-| [クックパッド開発者ブログ](https://techlife.cookpad.com/) | ブログ | <1/month | ★★★ | ja | [RSS](https://techlife.cookpad.com/feed) | ✅ 2026-11-22 |
-| [メルカリ engineering](https://engineering.mercari.com/blog/) | ブログ | ~4/month | ★★★ | ja | [RSS](https://engineering.mercari.com/blog/feed.xml) | 🤖 ボット拒否 |
+| [Cybozu Engineering](https://blog.cybozu.io/) | ブログ | ~7/month | ★★★ | ja | [RSS](https://blog.cybozu.io/feed) | ✅ 2026-11-29 |
+| [DeNA Engineering](https://engineering.dena.com/) | ブログ | ~9/month | ★★★ | ja | [RSS](https://engineering.dena.com/index.xml) | ✅ 2026-11-29 |
+| [Discord Engineering](https://discord.com/category/engineering) | ブログ | ~7/month | ★★★ | en | [RSS](https://discord.com/blog/rss.xml) | ✅ 2026-11-29 |
+| [Dropbox Tech](https://dropbox.tech/) | ブログ | ~2/month | ★★★ | en | [RSS](https://dropbox.tech/feed) | ✅ 2026-11-29 |
+| [Figma Engineering](https://www.figma.com/blog/engineering/) | ブログ | ~15/month | ★★★ | en | [RSS](https://www.figma.com/blog/feed/atom.xml) | ✅ 2026-11-29 |
+| [freee Developers Hub](https://developers.freee.co.jp/) | ブログ | ~4/month | ★★★ | ja | [RSS](https://developers.freee.co.jp/feed) | ✅ 2026-11-29 |
+| [LINE / LY Engineering](https://techblog.lycorp.co.jp/ja) | ブログ | ~15/month | ★★★ | ja | [RSS](https://techblog.lycorp.co.jp/ja/feed/index.xml) | ✅ 2026-11-29 |
+| [Netflix Tech Blog](https://netflixtechblog.com/) | ブログ | ~7/month | ★★★ | en | [RSS](https://netflixtechblog.com/feed) | ✅ 2026-11-29 |
+| [Shopify Engineering](https://shopify.engineering/) | ブログ | ~5/month | ★★★ | en | [RSS](https://shopify.engineering/blog.atom) | ✅ 2026-11-29 |
+| [Slack Engineering](https://slack.engineering/) | ブログ | <1/month | ★★★ | en | [RSS](https://slack.engineering/feed/) | ✅ 2026-11-29 |
+| [SmartHR Tech Blog](https://tech.smarthr.jp/) | ブログ | ~25/month | ★★★ | ja | [RSS](https://tech.smarthr.jp/feed) | ✅ 2026-11-29 |
+| [Stripe Engineering](https://stripe.com/blog/engineering) | ブログ | ~6/month | ★★★ | en | [RSS](https://stripe.com/blog/feed.rss) | ✅ 2026-11-29 |
+| [ZOZO TECH BLOG](https://techblog.zozo.com/) | ブログ | ~10/month | ★★★ | ja | [RSS](https://techblog.zozo.com/feed) | ✅ 2026-11-29 |
+| [クックパッド開発者ブログ](https://techlife.cookpad.com/) | ブログ | <1/month | ★★★ | ja | [RSS](https://techlife.cookpad.com/feed) | ✅ 2026-11-29 |
+| [メルカリ engineering](https://engineering.mercari.com/blog/) | ブログ | ~4/month | ★★★ | ja | [RSS](https://engineering.mercari.com/blog/feed.xml) | ⚠️ HTTP 503 |
 
 ### アグリゲータ
 
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
-| [Hacker News Front Page](https://news.ycombinator.com/) | ブログ | ~600/month | ★★ | en | [RSS](https://hnrss.org/frontpage) | ✅ 2026-11-22 |
-| [Publickey](https://www.publickey1.jp/) | ブログ | ~50/month | ★★ | ja | [RSS](https://www.publickey1.jp/atom.xml) | ✅ 2026-11-22 |
-| [Zenn Trending](https://zenn.dev/) | ブログ | ~100/month | ★★ | ja | [RSS](https://zenn.dev/feed) | ✅ 2026-11-22 |
-| [はてなブックマーク テクノロジー](https://b.hatena.ne.jp/hotentry/it) | ブログ | ~20/month | ★★★ | ja | [RSS](https://b.hatena.ne.jp/hotentry/it.rss) | ✅ 2026-11-22 |
+| [Hacker News Front Page](https://news.ycombinator.com/) | ブログ | ~300/month | ★★ | en | [RSS](https://hnrss.org/frontpage) | ✅ 2026-11-29 |
+| [Publickey](https://www.publickey1.jp/) | ブログ | ~40/month | ★★ | ja | [RSS](https://www.publickey1.jp/atom.xml) | ✅ 2026-11-29 |
+| [Zenn Trending](https://zenn.dev/) | ブログ | ~100/month | ★★ | ja | [RSS](https://zenn.dev/feed) | ✅ 2026-11-29 |
+| [はてなブックマーク テクノロジー](https://b.hatena.ne.jp/hotentry/it) | ブログ | ~55/month | ★★ | ja | [RSS](https://b.hatena.ne.jp/hotentry/it.rss) | ✅ 2026-11-29 |
 
 ¹ 記事ページがボット対策で自動取得を弾くため、URL ではなくフィードの要約文で購読する。
 <!-- END CATALOG -->
