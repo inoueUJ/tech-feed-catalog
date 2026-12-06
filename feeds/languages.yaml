@@ -12,7 +12,7 @@
   has_timestamps: true
   latest_post: '2026-11-19'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Deno
   url: https://deno.com/feed
   site: https://deno.com/blog
@@ -27,7 +27,7 @@
   has_timestamps: true
   latest_post: '2026-10-09'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Go Blog
   url: https://go.dev/blog/feed.atom
   site: https://go.dev/blog/
@@ -41,7 +41,7 @@
   has_timestamps: true
   latest_post: '2026-11-10'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Node.js
   url: https://nodejs.org/en/feed/blog.xml
   site: https://nodejs.org/en/blog
@@ -53,9 +53,9 @@
   volume: ~9/month
   radio_friendly: medium
   has_timestamps: true
-  latest_post: '2026-11-26'
+  latest_post: '2026-12-02'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: PHP
   url: https://www.php.net/feed.atom
   site: https://www.php.net/
@@ -69,7 +69,7 @@
   has_timestamps: true
   latest_post: '2026-11-26'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Python Insider
   url: https://blog.python.org/feeds/posts/default
   site: https://blog.python.org/
@@ -78,12 +78,12 @@
   language: en
   tags:
   - python
-  volume: ~8/month
+  volume: ~9/month
   radio_friendly: medium
   has_timestamps: true
   latest_post: '2026-11-16'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Ruby
   url: https://www.ruby-lang.org/en/feeds/news.rss
   site: https://www.ruby-lang.org/en/news/
@@ -92,12 +92,12 @@
   language: en
   tags:
   - ruby
-  volume: ~6/month
+  volume: ~5/month
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-11-18'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Rust Blog
   url: https://blog.rust-lang.org/feed.xml
   site: https://blog.rust-lang.org/
@@ -111,7 +111,7 @@
   has_timestamps: true
   latest_post: '2026-11-27'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Swift
   url: https://www.swift.org/atom.xml
   site: https://www.swift.org/blog/
@@ -125,7 +125,7 @@
   has_timestamps: true
   latest_post: '2026-11-11'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: TypeScript
   url: https://devblogs.microsoft.com/typescript/feed/
   site: https://devblogs.microsoft.com/typescript/
@@ -134,9 +134,9 @@
   language: en
   tags:
   - typescript
-  volume: <1/month
+  volume: ~1/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-10-20'
+  latest_post: '2026-12-04'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'

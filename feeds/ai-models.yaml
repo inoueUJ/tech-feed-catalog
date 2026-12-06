@@ -9,12 +9,12 @@
   tags:
   - claude
   - llm-research
-  volume: ~105/month
+  volume: ~100/month
   radio_friendly: medium
   has_timestamps: true
-  latest_post: '2026-11-25'
+  latest_post: '2026-12-05'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Anthropic News
   url: https://www.anthropic.com/sitemap.xml
   type: sitemap
@@ -25,12 +25,12 @@
   language: en
   tags:
   - claude
-  volume: ~135/month
+  volume: ~120/month
   radio_friendly: medium
   has_timestamps: false
-  latest_post: '2026-11-20'
+  latest_post: '2026-12-05'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Google AI Blog
   url: https://blog.google/technology/ai/rss/
   site: https://blog.google/technology/ai/
@@ -39,12 +39,12 @@
   language: en
   tags:
   - gemini
-  volume: ~10/month
+  volume: ~20/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-24'
+  latest_post: '2026-12-03'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Google DeepMind
   url: https://deepmind.google/blog/rss.xml
   site: https://deepmind.google/discover/blog/
@@ -57,9 +57,9 @@
   volume: ~10/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-24'
+  latest_post: '2026-12-01'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Google Gemini
   url: https://blog.google/products/gemini/rss/
   site: https://blog.google/products/gemini/
@@ -71,9 +71,9 @@
   volume: ~35/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-24'
+  latest_post: '2026-12-03'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Hugging Face
   url: https://huggingface.co/blog/feed.xml
   site: https://huggingface.co/blog
@@ -85,9 +85,9 @@
   volume: ~25/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-11-27'
+  latest_post: '2026-12-04'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: OpenAI News
   url: https://openai.com/news/rss.xml
   site: https://openai.com/news
@@ -100,9 +100,9 @@
   volume: ~80/month
   radio_friendly: medium
   has_timestamps: true
-  latest_post: '2026-11-24'
+  latest_post: '2026-12-05'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
 - name: Simon Willison
   url: https://simonwillison.net/atom/everything/
   site: https://simonwillison.net/
@@ -111,9 +111,9 @@
   language: en
   tags:
   - llm-research
-  volume: ~80/month
-  radio_friendly: high
+  volume: ~90/month
+  radio_friendly: medium
   has_timestamps: true
-  latest_post: '2026-11-28'
+  latest_post: '2026-12-05'
   status: ok
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
