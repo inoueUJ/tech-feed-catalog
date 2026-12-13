@@ -352,12 +352,12 @@
         "claude",
         "llm-research"
       ],
-      "volume": "~100/month",
+      "volume": "~95/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-05",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Anthropic News",
@@ -371,12 +371,12 @@
       "tags": [
         "claude"
       ],
-      "volume": "~120/month",
+      "volume": "~110/month",
       "radio_friendly": "medium",
       "has_timestamps": false,
-      "latest_post": "2026-12-05",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Google AI Blog",
@@ -388,12 +388,12 @@
       "tags": [
         "gemini"
       ],
-      "volume": "~20/month",
+      "volume": "~25/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Google DeepMind",
@@ -409,9 +409,9 @@
       "volume": "~10/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-01",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Google Gemini",
@@ -423,12 +423,12 @@
       "tags": [
         "gemini"
       ],
-      "volume": "~35/month",
+      "volume": "~30/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Hugging Face",
@@ -443,9 +443,9 @@
       "volume": "~25/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "OpenAI News",
@@ -461,9 +461,9 @@
       "volume": "~80/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-05",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Simon Willison",
@@ -475,12 +475,12 @@
       "tags": [
         "llm-research"
       ],
-      "volume": "~90/month",
+      "volume": "~110/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-05",
+      "latest_post": "2026-12-12",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Antigravity",
@@ -495,11 +495,12 @@
         "ai-coding",
         "gemini"
       ],
-      "volume": "unknown",
+      "volume": "~6/month",
       "radio_friendly": "high",
-      "has_timestamps": false,
+      "has_timestamps": true,
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13",
+      "latest_post": "2026-12-08"
     },
     {
       "name": "Claude Blog",
@@ -519,7 +520,7 @@
       "has_timestamps": false,
       "latest_post": "2026-10-02",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Claude Code",
@@ -538,7 +539,7 @@
       "has_timestamps": true,
       "latest_post": "2026-09-15",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Codex Changelog",
@@ -551,12 +552,12 @@
         "openai",
         "ai-coding"
       ],
-      "volume": "~25/month",
+      "volume": "~30/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-12",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Cursor Changelog",
@@ -571,9 +572,9 @@
       "volume": "~3/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-11-06",
+      "latest_post": "2026-12-07",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "GitHub Copilot",
@@ -589,9 +590,9 @@
       "volume": "~15/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-02",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Zed",
@@ -606,9 +607,9 @@
       "volume": "<1/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-09-16",
+      "latest_post": "2026-12-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "AWS Architecture Blog",
@@ -623,9 +624,9 @@
       "volume": "~20/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-20",
+      "latest_post": "2026-12-07",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "AWS News",
@@ -637,12 +638,12 @@
       "tags": [
         "aws"
       ],
-      "volume": "~430/month",
+      "volume": "~250/month",
       "radio_friendly": "low",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Cloudflare Blog",
@@ -654,12 +655,12 @@
       "tags": [
         "cloudflare"
       ],
-      "volume": "~20/month",
+      "volume": "~25/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Cloudflare Changelog",
@@ -671,12 +672,12 @@
       "tags": [
         "cloudflare"
       ],
-      "volume": "~130/month",
+      "volume": "~135/month",
       "radio_friendly": "low",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Docker",
@@ -691,9 +692,9 @@
       "volume": "~10/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "DuckDB",
@@ -708,9 +709,9 @@
       "volume": "~9/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-01",
+      "latest_post": "2026-12-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Fly.io",
@@ -725,9 +726,9 @@
       "volume": "~4/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-23",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "GitHub Changelog",
@@ -739,12 +740,12 @@
       "tags": [
         "github"
       ],
-      "volume": "~150/month",
+      "volume": "~100/month",
       "radio_friendly": "low",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-12",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Google Cloud Blog",
@@ -759,9 +760,9 @@
       "volume": "~150/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Grafana",
@@ -777,8 +778,8 @@
       "radio_friendly": "high",
       "has_timestamps": true,
       "status": "ok",
-      "last_checked": "2026-12-06",
-      "latest_post": "2026-12-03"
+      "last_checked": "2026-12-13",
+      "latest_post": "2026-12-11"
     },
     {
       "name": "HashiCorp",
@@ -790,12 +791,12 @@
       "tags": [
         "observability"
       ],
-      "volume": "~15/month",
+      "volume": "~10/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-23",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Kubernetes",
@@ -807,12 +808,12 @@
       "tags": [
         "containers"
       ],
-      "volume": "~6/month",
+      "volume": "~5/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-01",
+      "latest_post": "2026-12-08",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "PlanetScale",
@@ -827,9 +828,9 @@
       "volume": "~10/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-02",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Sentry",
@@ -844,9 +845,9 @@
       "volume": "~10/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Supabase",
@@ -858,12 +859,12 @@
       "tags": [
         "databases"
       ],
-      "volume": "~10/month",
+      "volume": "~15/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Vercel Blog",
@@ -879,9 +880,9 @@
       "volume": "~110/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Vercel Changelog",
@@ -898,9 +899,9 @@
       "volume": "~110/month",
       "radio_friendly": "low",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Bun",
@@ -913,12 +914,12 @@
         "nodejs",
         "typescript"
       ],
-      "volume": "~2/month",
+      "volume": "~1/month",
       "radio_friendly": "high",
       "has_timestamps": true,
       "latest_post": "2026-11-19",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Deno",
@@ -936,7 +937,7 @@
       "has_timestamps": true,
       "latest_post": "2026-10-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Go Blog",
@@ -953,7 +954,7 @@
       "has_timestamps": true,
       "latest_post": "2026-11-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Node.js",
@@ -965,12 +966,12 @@
       "tags": [
         "nodejs"
       ],
-      "volume": "~9/month",
+      "volume": "~10/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-02",
+      "latest_post": "2026-12-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "PHP",
@@ -985,9 +986,9 @@
       "volume": "~10/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-11-26",
+      "latest_post": "2026-12-08",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Python Insider",
@@ -1002,9 +1003,9 @@
       "volume": "~9/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-11-16",
+      "latest_post": "2026-12-08",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Ruby",
@@ -1016,12 +1017,12 @@
       "tags": [
         "ruby"
       ],
-      "volume": "~5/month",
+      "volume": "~6/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-18",
+      "latest_post": "2026-12-08",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Rust Blog",
@@ -1033,12 +1034,12 @@
       "tags": [
         "rust"
       ],
-      "volume": "~5/month",
+      "volume": "~4/month",
       "radio_friendly": "high",
       "has_timestamps": true,
       "latest_post": "2026-11-27",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Swift",
@@ -1050,12 +1051,12 @@
       "tags": [
         "swift"
       ],
-      "volume": "~2/month",
+      "volume": "~1/month",
       "radio_friendly": "high",
       "has_timestamps": true,
       "latest_post": "2026-11-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "TypeScript",
@@ -1072,7 +1073,7 @@
       "has_timestamps": true,
       "latest_post": "2026-12-04",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Astro",
@@ -1087,9 +1088,9 @@
       "volume": "~2/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-30",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Chrome for Developers",
@@ -1101,12 +1102,12 @@
       "tags": [
         "browsers"
       ],
-      "volume": "~4/month",
+      "volume": "~3/month",
       "radio_friendly": "high",
       "has_timestamps": true,
       "latest_post": "2026-10-07",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Mozilla Hacks",
@@ -1123,7 +1124,7 @@
       "has_timestamps": true,
       "latest_post": "2026-08-24",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Next.js",
@@ -1140,9 +1141,9 @@
       "volume": "~6/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-02",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "React",
@@ -1159,7 +1160,7 @@
       "has_timestamps": true,
       "latest_post": "2026-09-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Svelte",
@@ -1176,7 +1177,7 @@
       "has_timestamps": true,
       "latest_post": "2026-12-01",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Tailwind CSS",
@@ -1193,7 +1194,7 @@
       "has_timestamps": true,
       "latest_post": "2026-09-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Vite",
@@ -1205,12 +1206,12 @@
       "tags": [
         "vue"
       ],
-      "volume": "~3/month",
+      "volume": "~2/month",
       "radio_friendly": "high",
       "has_timestamps": true,
       "latest_post": "2026-11-26",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Vue.js",
@@ -1227,8 +1228,8 @@
       "has_timestamps": true,
       "latest_post": "2024-09-01",
       "status": "stale",
-      "last_checked": "2026-12-06",
-      "status_detail": "no new posts for 826 days"
+      "last_checked": "2026-12-13",
+      "status_detail": "no new posts for 833 days"
     },
     {
       "name": "WebKit",
@@ -1243,9 +1244,9 @@
       "volume": "~6/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-18",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Cloudflare Security",
@@ -1261,9 +1262,9 @@
       "volume": "~15/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "GitHub Security",
@@ -1279,9 +1280,9 @@
       "volume": "~15/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-02",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Google Project Zero",
@@ -1296,9 +1297,9 @@
       "volume": "~2/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-23",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Google Security Blog",
@@ -1315,8 +1316,8 @@
       "has_timestamps": true,
       "latest_post": "2026-04-23",
       "status": "stale",
-      "last_checked": "2026-12-06",
-      "status_detail": "no new posts for 226 days"
+      "last_checked": "2026-12-13",
+      "status_detail": "no new posts for 233 days"
     },
     {
       "name": "Rust Security Advisories",
@@ -1332,9 +1333,9 @@
       "volume": "~165/month",
       "radio_friendly": "low",
       "has_timestamps": true,
-      "latest_post": "2026-12-05",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Cybozu Engineering",
@@ -1351,7 +1352,7 @@
       "has_timestamps": true,
       "latest_post": "2026-12-01",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "DeNA Engineering",
@@ -1366,9 +1367,9 @@
       "volume": "~8/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-26",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Discord Engineering",
@@ -1383,9 +1384,9 @@
       "volume": "~6/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-24",
+      "latest_post": "2026-12-08",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Dropbox Tech",
@@ -1400,9 +1401,9 @@
       "volume": "~2/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-05",
+      "latest_post": "2026-12-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Figma Engineering",
@@ -1417,9 +1418,9 @@
       "volume": "~15/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "freee Developers Hub",
@@ -1431,12 +1432,12 @@
       "tags": [
         "japan-tech"
       ],
-      "volume": "~9/month",
+      "volume": "~25/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-06",
+      "latest_post": "2026-12-13",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "LINE / LY Engineering",
@@ -1453,7 +1454,7 @@
       "has_timestamps": true,
       "latest_post": "2026-12-03",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Netflix Tech Blog",
@@ -1465,12 +1466,12 @@
       "tags": [
         "global-tech"
       ],
-      "volume": "~6/month",
+      "volume": "~5/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-11-30",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Shopify Engineering",
@@ -1485,9 +1486,9 @@
       "volume": "~6/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-08",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Slack Engineering",
@@ -1499,12 +1500,12 @@
       "tags": [
         "global-tech"
       ],
-      "volume": "<1/month",
+      "volume": "~10/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-07-14",
+      "latest_post": "2026-12-09",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "SmartHR Tech Blog",
@@ -1519,9 +1520,9 @@
       "volume": "~30/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Stripe Engineering",
@@ -1536,9 +1537,9 @@
       "volume": "~6/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-10",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "ZOZO TECH BLOG",
@@ -1550,12 +1551,12 @@
       "tags": [
         "japan-tech"
       ],
-      "volume": "~10/month",
+      "volume": "~9/month",
       "radio_friendly": "high",
       "has_timestamps": true,
-      "latest_post": "2026-12-04",
+      "latest_post": "2026-12-11",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "クックパッド開発者ブログ",
@@ -1572,7 +1573,7 @@
       "has_timestamps": true,
       "latest_post": "2026-09-02",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "メルカリ engineering",
@@ -1589,7 +1590,7 @@
       "has_timestamps": true,
       "latest_post": "2026-11-19",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Hacker News Front Page",
@@ -1604,9 +1605,9 @@
       "volume": "~600/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-06",
+      "latest_post": "2026-12-13",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Publickey",
@@ -1618,12 +1619,12 @@
       "tags": [
         "japan-tech"
       ],
-      "volume": "~50/month",
+      "volume": "~40/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-03",
+      "latest_post": "2026-12-13",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Zenn Trending",
@@ -1639,9 +1640,9 @@
       "volume": "~100/month",
       "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-06",
+      "latest_post": "2026-12-13",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "はてなブックマーク テクノロジー",
@@ -1654,12 +1655,12 @@
         "hatena",
         "japan-tech"
       ],
-      "volume": "~15/month",
-      "radio_friendly": "high",
+      "volume": "~45/month",
+      "radio_friendly": "medium",
       "has_timestamps": true,
-      "latest_post": "2026-12-06",
+      "latest_post": "2026-12-13",
       "status": "ok",
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-13"
     }
   ]
 }
