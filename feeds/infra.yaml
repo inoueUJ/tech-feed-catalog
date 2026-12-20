@@ -6,12 +6,12 @@
   language: en
   tags:
   - aws
-  volume: ~20/month
+  volume: ~15/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-07'
+  latest_post: '2026-12-17'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: AWS News
   url: https://aws.amazon.com/about-aws/whats-new/recent/feed/
   site: https://aws.amazon.com/new/
@@ -20,12 +20,12 @@
   language: en
   tags:
   - aws
-  volume: ~250/month
+  volume: ~335/month
   radio_friendly: low
   has_timestamps: true
-  latest_post: '2026-12-11'
+  latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Cloudflare Blog
   url: https://blog.cloudflare.com/rss/
   site: https://blog.cloudflare.com/
@@ -37,9 +37,9 @@
   volume: ~25/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-11'
+  latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Cloudflare Changelog
   url: https://developers.cloudflare.com/changelog/rss.xml
   site: https://developers.cloudflare.com/changelog/
@@ -48,12 +48,12 @@
   language: en
   tags:
   - cloudflare
-  volume: ~135/month
+  volume: ~145/month
   radio_friendly: low
   has_timestamps: true
-  latest_post: '2026-12-11'
+  latest_post: '2026-12-19'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Docker
   url: https://www.docker.com/blog/feed/
   site: https://www.docker.com/blog/
@@ -65,9 +65,9 @@
   volume: ~10/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-09'
+  latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: DuckDB
   url: https://duckdb.org/feed.xml
   site: https://duckdb.org/news/
@@ -79,9 +79,9 @@
   volume: ~9/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-09'
+  latest_post: '2026-12-16'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Fly.io
   url: https://fly.io/blog/feed.xml
   site: https://fly.io/blog/
@@ -90,12 +90,12 @@
   language: en
   tags:
   - observability
-  volume: ~4/month
+  volume: ~5/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-10'
+  latest_post: '2026-12-16'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: GitHub Changelog
   url: https://github.blog/changelog/feed/
   site: https://github.blog/changelog/
@@ -104,12 +104,12 @@
   language: en
   tags:
   - github
-  volume: ~100/month
+  volume: ~150/month
   radio_friendly: low
   has_timestamps: true
-  latest_post: '2026-12-12'
+  latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Google Cloud Blog
   url: https://cloudblog.withgoogle.com/rss/
   site: https://cloud.google.com/blog
@@ -118,12 +118,12 @@
   language: en
   tags:
   - gcp
-  volume: ~150/month
+  volume: ~180/month
   radio_friendly: high
-  has_timestamps: true
-  latest_post: '2026-12-11'
+  has_timestamps: false
+  latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Grafana
   url: https://grafana.com/blog/index.xml
   site: https://grafana.com/blog/
@@ -136,8 +136,8 @@
   radio_friendly: high
   has_timestamps: true
   status: ok
-  last_checked: '2026-12-13'
-  latest_post: '2026-12-11'
+  last_checked: '2026-12-20'
+  latest_post: '2026-12-18'
 - name: HashiCorp
   url: https://www.hashicorp.com/blog/feed.xml
   site: https://www.hashicorp.com/blog
@@ -151,7 +151,7 @@
   has_timestamps: true
   latest_post: '2026-12-11'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Kubernetes
   url: https://kubernetes.io/feed.xml
   site: https://kubernetes.io/blog/
@@ -163,9 +163,9 @@
   volume: ~5/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-08'
+  latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: PlanetScale
   url: https://planetscale.com/blog/rss.xml
   site: https://planetscale.com/blog
@@ -177,9 +177,9 @@
   volume: ~10/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-11'
+  latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Sentry
   url: https://blog.sentry.io/feed.xml
   site: https://blog.sentry.io/
@@ -191,9 +191,9 @@
   volume: ~10/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-10'
+  latest_post: '2026-12-15'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Supabase
   url: https://supabase.com/rss.xml
   site: https://supabase.com/blog
@@ -205,9 +205,9 @@
   volume: ~15/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-11'
+  latest_post: '2026-12-17'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Vercel Blog
   url: https://vercel.com/blog/feed
   site: https://vercel.com/blog
@@ -217,12 +217,12 @@
   tags:
   - vercel
   - nextjs
-  volume: ~110/month
+  volume: ~115/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-11'
+  latest_post: '2026-12-19'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
 - name: Vercel Changelog
   url: https://vercel.com/atom
   same_as: https://vercel.com/blog/feed
@@ -233,9 +233,9 @@
   tags:
   - vercel
   - nextjs
-  volume: ~110/month
+  volume: ~115/month
   radio_friendly: low
   has_timestamps: true
-  latest_post: '2026-12-11'
+  latest_post: '2026-12-19'
   status: ok
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-20'
