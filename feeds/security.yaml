@@ -13,21 +13,6 @@
   latest_post: '2026-12-16'
   status: ok
   last_checked: '2026-12-20'
-- name: GitHub Security
-  url: https://github.blog/security/feed/
-  site: https://github.blog/security/
-  category: security
-  kind: blog
-  language: en
-  tags:
-  - security
-  - github
-  volume: ~25/month
-  radio_friendly: high
-  has_timestamps: true
-  latest_post: '2026-12-18'
-  status: ok
-  last_checked: '2026-12-20'
 - name: Google Project Zero
   url: https://googleprojectzero.blogspot.com/feeds/posts/default
   site: https://googleprojectzero.blogspot.com/

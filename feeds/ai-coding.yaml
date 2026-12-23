@@ -77,21 +77,6 @@
   latest_post: '2026-12-07'
   status: ok
   last_checked: '2026-12-20'
-- name: GitHub Copilot
-  url: https://github.blog/ai-and-ml/github-copilot/feed/
-  site: https://github.blog/ai-and-ml/github-copilot/
-  category: ai-coding
-  kind: blog
-  language: en
-  tags:
-  - ai-coding
-  - github
-  volume: ~25/month
-  radio_friendly: high
-  has_timestamps: true
-  latest_post: '2026-12-18'
-  status: ok
-  last_checked: '2026-12-20'
 - name: Zed
   url: https://zed.dev/blog.rss
   site: https://zed.dev/blog
