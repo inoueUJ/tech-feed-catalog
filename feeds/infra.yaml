@@ -96,6 +96,14 @@
   latest_post: '2026-12-16'
   status: ok
   last_checked: '2026-12-20'
+- name: GitHub Blog
+  url: https://blog.github.com/feed/
+  site: https://blog.github.com/
+  category: infra
+  kind: blog
+  language: en
+  tags:
+  - github
 - name: GitHub Changelog
   url: https://github.blog/changelog/feed/
   site: https://github.blog/changelog/

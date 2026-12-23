@@ -34,7 +34,7 @@ notebooklm-radio の設定ファイルは、このカタログを元にしたビ
 
 <!-- BEGIN CATALOG -->
 
-**76 フィード**・8 カテゴリ・74 件が稼働確認済み
+**75 フィード**・8 カテゴリ・72 件が稼働確認済み
 
 ### AI モデル・研究
 
@@ -58,7 +58,6 @@ notebooklm-radio の設定ファイルは、このカタログを元にしたビ
 | [Claude Code](https://code.claude.com/docs/en/whats-new) | リリース | <1/month | ★★ | en | [RSS](https://code.claude.com/docs/en/whats-new/rss.xml) | ✅ 2026-12-20 |
 | [Codex Changelog](https://developers.openai.com/codex/changelog) | 変更履歴 | ~25/month | ★★ | en | [RSS](https://developers.openai.com/codex/changelog/rss.xml) | ✅ 2026-12-20 |
 | [Cursor Changelog](https://cursor.com/changelog) | 変更履歴 | ~3/month | ★★ | en | [RSS](https://cursor.com/changelog/rss.xml) | ✅ 2026-12-20 |
-| [GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/) | ブログ | ~25/month | ★★★ | en | [RSS](https://github.blog/ai-and-ml/github-copilot/feed/) | ✅ 2026-12-20 |
 | [Zed](https://zed.dev/blog) | ブログ | ~5/month | ★★★ | en | [RSS](https://zed.dev/blog.rss) | ✅ 2026-12-20 |
 
 ### クラウド・インフラ
@@ -72,6 +71,7 @@ notebooklm-radio の設定ファイルは、このカタログを元にしたビ
 | [Docker](https://www.docker.com/blog/) | ブログ | ~10/month | ★★★ | en | [RSS](https://www.docker.com/blog/feed/) | ✅ 2026-12-20 |
 | [DuckDB](https://duckdb.org/news/) | ブログ | ~9/month | ★★★ | en | [RSS](https://duckdb.org/feed.xml) | ✅ 2026-12-20 |
 | [Fly.io](https://fly.io/blog/) | ブログ | ~5/month | ★★★ | en | [RSS](https://fly.io/blog/feed.xml) | ✅ 2026-12-20 |
+| [GitHub Blog](https://blog.github.com/) | ブログ | ? | ? | en | [RSS](https://blog.github.com/feed/) | ✅ ? |
 | [GitHub Changelog](https://github.blog/changelog/) | 変更履歴 | ~150/month | ★ | en | [RSS](https://github.blog/changelog/feed/) | ✅ 2026-12-20 |
 | [Google Cloud Blog](https://cloud.google.com/blog) | ブログ | ~180/month | ★★★ | en | [RSS](https://cloudblog.withgoogle.com/rss/) | ✅ 2026-12-20 |
 | [Grafana](https://grafana.com/blog/) | ブログ | ~10/month | ★★★ | en | [RSS](https://grafana.com/blog/index.xml) | ✅ 2026-12-20 |
@@ -118,7 +118,6 @@ notebooklm-radio の設定ファイルは、このカタログを元にしたビ
 | フィード | 種類 | 月あたり | ラジオ向き | 言語 | フィード URL | 確認日 |
 |---|---|---|---|---|---|---|
 | [Cloudflare Security](https://blog.cloudflare.com/tag/security/) | ブログ | ~10/month | ★★★ | en | [RSS](https://blog.cloudflare.com/tag/security/rss/) | ✅ 2026-12-20 |
-| [GitHub Security](https://github.blog/security/) | ブログ | ~25/month | ★★★ | en | [RSS](https://github.blog/security/feed/) | ✅ 2026-12-20 |
 | [Google Project Zero](https://googleprojectzero.blogspot.com/) | ブログ | ~2/month | ★★★ | en | [RSS](https://googleprojectzero.blogspot.com/feeds/posts/default) | ✅ 2026-12-20 |
 | [Google Security Blog](https://security.googleblog.com/) | ブログ | <1/month | ★★★ | en | [RSS](https://security.googleblog.com/feeds/posts/default) | 💤 no new posts for 240 days |
 | [Rust Security Advisories](https://rustsec.org/advisories/) | 変更履歴 | ~130/month | ★ | en | [RSS](https://rustsec.org/feed.xml) | ✅ 2026-12-20 |
