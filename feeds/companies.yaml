@@ -11,7 +11,7 @@
   has_timestamps: true
   latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: DeNA Engineering
   url: https://engineering.dena.com/index.xml
   site: https://engineering.dena.com/
@@ -25,7 +25,7 @@
   has_timestamps: true
   latest_post: '2026-12-15'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Discord Engineering
   url: https://discord.com/blog/rss.xml
   site: https://discord.com/category/engineering
@@ -37,9 +37,9 @@
   volume: ~6/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-17'
+  latest_post: '2026-12-22'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Dropbox Tech
   url: https://dropbox.tech/feed
   site: https://dropbox.tech/
@@ -53,7 +53,7 @@
   has_timestamps: true
   latest_post: '2026-12-17'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Figma Engineering
   url: https://www.figma.com/blog/feed/atom.xml
   site: https://www.figma.com/blog/engineering/
@@ -67,7 +67,7 @@
   has_timestamps: true
   latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: freee Developers Hub
   url: https://developers.freee.co.jp/feed
   site: https://developers.freee.co.jp/
@@ -76,12 +76,12 @@
   language: ja
   tags:
   - japan-tech
-  volume: ~65/month
+  volume: ~60/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-20'
+  latest_post: '2026-12-23'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: LINE / LY Engineering
   url: https://techblog.lycorp.co.jp/ja/feed/index.xml
   site: https://techblog.lycorp.co.jp/ja
@@ -90,12 +90,12 @@
   language: ja
   tags:
   - japan-tech
-  volume: ~15/month
+  volume: ~20/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-17'
+  latest_post: '2026-12-23'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Netflix Tech Blog
   url: https://netflixtechblog.com/feed
   site: https://netflixtechblog.com/
@@ -104,12 +104,12 @@
   language: en
   tags:
   - global-tech
-  volume: ~6/month
+  volume: ~5/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-19'
+  latest_post: '2026-12-21'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Shopify Engineering
   url: https://shopify.engineering/blog.atom
   site: https://shopify.engineering/
@@ -123,7 +123,7 @@
   has_timestamps: true
   latest_post: '2026-12-08'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Slack Engineering
   url: https://slack.engineering/feed/
   site: https://slack.engineering/
@@ -132,12 +132,12 @@
   language: en
   tags:
   - global-tech
-  volume: ~3/month
+  volume: ~2/month
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-12-09'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: SmartHR Tech Blog
   url: https://tech.smarthr.jp/feed
   site: https://tech.smarthr.jp/
@@ -146,12 +146,12 @@
   language: ja
   tags:
   - japan-tech
-  volume: ~30/month
+  volume: ~35/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-18'
+  latest_post: '2026-12-22'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Stripe Engineering
   url: https://stripe.com/blog/feed.rss
   site: https://stripe.com/blog/engineering
@@ -165,7 +165,7 @@
   has_timestamps: true
   latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: ZOZO TECH BLOG
   url: https://techblog.zozo.com/feed
   site: https://techblog.zozo.com/
@@ -177,9 +177,9 @@
   volume: ~9/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-18'
+  latest_post: '2026-12-22'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: クックパッド開発者ブログ
   url: https://techlife.cookpad.com/feed
   site: https://techlife.cookpad.com/
@@ -193,7 +193,7 @@
   has_timestamps: true
   latest_post: '2026-09-02'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: メルカリ engineering
   url: https://engineering.mercari.com/blog/feed.xml
   site: https://engineering.mercari.com/blog/
@@ -202,9 +202,9 @@
   language: ja
   tags:
   - japan-tech
-  volume: ~5/month
+  volume: ~4/month
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-11-19'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'

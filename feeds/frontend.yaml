@@ -11,7 +11,7 @@
   has_timestamps: true
   latest_post: '2026-12-10'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Chrome for Developers
   url: https://developer.chrome.com/static/blog/feed.xml
   site: https://developer.chrome.com/blog
@@ -20,12 +20,12 @@
   language: en
   tags:
   - browsers
-  volume: ~8/month
+  volume: ~9/month
   radio_friendly: high
   has_timestamps: true
-  latest_post: '2026-12-16'
+  latest_post: '2026-12-17'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Mozilla Hacks
   url: https://hacks.mozilla.org/feed/
   site: https://hacks.mozilla.org/
@@ -39,7 +39,7 @@
   has_timestamps: true
   latest_post: '2026-08-24'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Next.js
   url: https://nextjs.org/feed.xml
   site: https://nextjs.org/blog
@@ -50,12 +50,12 @@
   - nextjs
   - react
   - vercel
-  volume: ~6/month
+  volume: ~5/month
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-12-16'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: React
   url: https://react.dev/rss.xml
   site: https://react.dev/blog
@@ -69,7 +69,7 @@
   has_timestamps: true
   latest_post: '2026-09-09'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Svelte
   url: https://svelte.dev/blog/rss.xml
   site: https://svelte.dev/blog
@@ -78,12 +78,12 @@
   language: en
   tags:
   - svelte
-  volume: ~2/month
+  volume: ~1/month
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-12-01'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Tailwind CSS
   url: https://tailwindcss.com/feeds/feed.xml
   site: https://tailwindcss.com/blog
@@ -97,7 +97,7 @@
   has_timestamps: true
   latest_post: '2026-09-09'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Vite
   url: https://vite.dev/blog.rss
   site: https://vite.dev/blog
@@ -111,7 +111,7 @@
   has_timestamps: true
   latest_post: '2026-11-26'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
 - name: Vue.js
   url: https://blog.vuejs.org/feed.rss
   site: https://blog.vuejs.org/
@@ -125,8 +125,8 @@
   has_timestamps: true
   latest_post: '2024-09-01'
   status: stale
-  last_checked: '2026-12-20'
-  status_detail: no new posts for 840 days
+  last_checked: '2026-12-23'
+  status_detail: no new posts for 843 days
 - name: WebKit
   url: https://webkit.org/feed/
   site: https://webkit.org/blog/
@@ -135,9 +135,9 @@
   language: en
   tags:
   - browsers
-  volume: ~7/month
+  volume: ~6/month
   radio_friendly: high
   has_timestamps: true
   latest_post: '2026-12-18'
   status: ok
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-23'
